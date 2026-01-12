@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;1,400;&display=swap');
+@import 'tailwindcss';
+font-face {
+    font-family: 'Inter';
+    src: url('Inter') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+font-face {
+    font-family: 'Poppins';
+    src: url('Poppins') format('truetype');
+    font-weight: bold;
+    font-style: bold;
+}
+body{
+    background-color: #00171f;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@layer componets {
+    h1, h2, h3, h4, h5, h6, a {
+        font-family: 'Poppins';
+    }
+    p{
+        font-family: 'Inter';
+    }
+
+};
+@theme {
+    --bg-primary: #ff9770;
+    /* header */
+    --header_bg:#003459;
+    --header_text:#000;
+    --header_active:#ff9770;
+    /* footer */
+    --footer_bg:'#00171f';
+    /* text */
+    --text-primary:'#003566';
+    /* animation */
+    --animate-ScrollBounce:'scroll-bounce 15s linear infinite';
+    --animate-ScrollRotate:'scroll-rotate 20s linear infinite';
+    @keyframes fade-in-up {
+        0%, 100%{
+            transform: 'translateX(0) translateY(0) scale(1)';
+        },
+        25%{
+            transform: 'translateX(-25%) translateY(-2px) scale(1.02)';
+        },
+        50%{
+            transform: 'translateX(-50%) translateY(0) scale(1)';
+        },
+        75%{
+            transform: 'translateX(-75%) translateY(-1px) scale(1.01)';
+        }
+    }
+}
+
